@@ -21,11 +21,13 @@
 ![Git](https://img.shields.io/badge/Git-F05032.svg?style=flat&logo=git&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED.svg?style=flat&logo=docker&logoColor=white)
 
-![Neovim](https://img.shields.io/badge/Neovim-57A143.svg?style=flat&logo=neovim&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-%23007ACC.svg?style=flat&logo=visual-studio-code&logoColor=white)
+![Neovim](https://img.shields.io/badge/Neovim-57A143.svg?style=flat&logo=neovim&logoColor=white)
+![tmux](https://img.shields.io/badge/tmux-1BB91F.svg?style=flat&logo=tmux&logoColor=white)
 
-<h2 align="center">📫 Contact</h2>
+<p style="font-size: 20px" align="center">📫 Contact</p>
 
+---
 <p align="center">
   <a href="mailto:ethan.lesobre@epitech.eu">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
